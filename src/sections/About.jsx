@@ -23,14 +23,14 @@ export default function About() {
         {
             icon: <Mail className="w-5 h-5 text-indigo-600" />,
             label: 'Sales',
-            value: 'sales@hexcode.ai',
-            link: 'mailto:sales@hexcode.ai'
+            value: 'sales@leadlocker.io',
+            link: 'mailto:sales@leadlocker.io'
         },
         {
             icon: <Mail className="w-5 h-5 text-indigo-600" />,
             label: 'Support',
-            value: 'support@hexcode.ai',
-            link: 'mailto:support@hexcode.ai'
+            value: 'support@leadlocker.io',
+            link: 'mailto:support@leadlocker.io'
         },
         {
             icon: <Phone className="w-5 h-5 text-indigo-600" />,
@@ -41,14 +41,14 @@ export default function About() {
         {
             icon: <Linkedin className="w-5 h-5 text-blue-700" />,
             label: 'LinkedIn',
-            value: 'Hexcode AI',
-            link: 'https://linkedin.com/company/hexcode-ai'
+            value: 'LeadLocker.io',
+            link: 'https://linkedin.com/company/leadlocker-io'
         },
         {
             icon: <Instagram className="w-5 h-5 text-pink-600" />,
             label: 'Instagram',
-            value: '@hexcode.ai',
-            link: 'https://instagram.com/hexcode.ai'
+            value: '@leadlocker.io',
+            link: 'https://instagram.com/leadlocker.io'
         }
     ];
 
@@ -62,10 +62,10 @@ export default function About() {
                         <span className="text-3xl">ℹ️</span>
                     </div>
                     <h1 className="text-5xl font-bold text-gray-900 mb-4">
-                        About Hexcode AI
+                        About LeadLocker.io
                     </h1>
                     <p className="text-xl text-gray-700">
-                        Learn about <span className="font-bold text-indigo-600">Hexcode AI&apos;s</span> story, mission, and background
+                        Learn about <span className="font-bold text-indigo-600">LeadLocker.io&apos;s</span> story, mission, and background. Never Miss A Lead. Never Miss A Call.
                     </p>
                 </div>
 

@@ -7,8 +7,8 @@ import {twMerge} from "tailwind-merge";
 const dmSans = DM_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Light Saas Landing Page",
-  description: "Template created by Frontend Tribe",
+  title: "LeadLocker.io — Never Miss A Lead. Never Miss A Call.",
+  description: "LeadLocker.io helps you Never Miss A Lead and Never Miss A Call. AI-powered sales outreach and call handling.",
 };
 
 export default function RootLayout({

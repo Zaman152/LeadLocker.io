@@ -21,10 +21,9 @@ const sectionRef = useRef(null);
     <section ref={sectionRef} className="bg-gradient-to-b from-white to-[#D2DCFF] py-24 overflow-x-clip">
       <div className="container">
         <div className="section-heading relative">
-          <h2 className="section-title">Sign up for free today</h2>
+          <h2 className="section-title">Sign up for free today with LeadLocker.io</h2>
           <p className="section-description mt-5">
-            Celebrate the joy of accomplishment with an app designed to track
-            your progress and motivate your efforts.
+            Never Miss A Lead — get started now. Never Miss A Call when it matters most.
           </p>
           <motion.img
             src={starImage.src}
@@ -46,7 +45,7 @@ const sectionRef = useRef(null);
           />
         </div>
         <div className="flex gap-2 mt-10 justify-center">
-          <button className="btn btn-primary">Get for free</button>
+          <button className="btn btn-primary">Start with LeadLocker.io — Never Miss A Lead</button>
           <button className="btn btn-text gap-1">
             <span>Learn more</span>
             <ArrowRight className="h-5 w-5" />

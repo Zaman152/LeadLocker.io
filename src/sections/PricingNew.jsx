@@ -1,6 +1,6 @@
 import { Check, AlertCircle } from 'lucide-react';
 
-export default function HexcodePricingPage() {
+export default function LeadLockerPricingPage() {
     const pricingPlans = [
         {
             name: 'Growth',
@@ -79,10 +79,10 @@ export default function HexcodePricingPage() {
                 {/* Header */}
                 <div className="text-center mb-16">
                     <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-4">
-                        💲 Hexcode AI Pricing & Drawbacks
+                        💲 LeadLocker.io Pricing & Drawbacks
                     </h1>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                        Review the pricing plans for <span className="font-bold text-indigo-600">Hexcode AI</span> alongside a look at the potential drawbacks:
+                        Review the pricing plans for <span className="font-bold text-indigo-600">LeadLocker.io</span> alongside a look at the potential drawbacks:
                     </p>
                 </div>
 
@@ -128,7 +128,7 @@ export default function HexcodePricingPage() {
                                     ? 'bg-white text-gray-900 hover:bg-gray-100'
                                     : 'bg-gray-900 text-white hover:bg-gray-800'
                                     }`}>
-                                    Get started
+                                    Get Started with LeadLocker.io — Never Miss A Lead
                                 </button>
 
                                 <ul className="space-y-3">
